@@ -1,0 +1,253 @@
+{
+  "metrics": {
+    "total_cases": 24,
+    "contradiction_precision": 1.0,
+    "contradiction_recall": 0.4286,
+    "contradiction_f1": 0.6,
+    "scope_false_positive_rate": 0.0,
+    "citation_faithfulness_rate": 1.0,
+    "avg_latency_ms": 4308.28
+  },
+  "details": [
+    {
+      "case_id": "eval_01",
+      "topic": "meal_reimbursement_limit",
+      "expected": "CONTRADICTION",
+      "predicted": "TEMPORAL_UPDATE",
+      "correct": false,
+      "severity": "LOW",
+      "latency_ms": 0.23,
+      "summary": "The Travel and Expense Policy from June 2024 updates the meal reimbursement limit for full-time employees from $50/day to $75/day."
+    },
+    {
+      "case_id": "eval_02",
+      "topic": "alcohol_reimbursement",
+      "expected": "CONTRADICTION",
+      "predicted": "SCOPE_DIFFERENCE",
+      "correct": false,
+      "severity": "LOW",
+      "latency_ms": 0.09,
+      "summary": "The employee handbook strictly bans all alcohol reimbursement, whereas the travel and expense policy allows client-hosting alcohol expenses with VP pre-approval, creating a scope-based exception rather than a direct contradiction."
+    },
+    {
+      "case_id": "eval_03",
+      "topic": "core_collaboration_hours",
+      "expected": "CONTRADICTION",
+      "predicted": "TEMPORAL_UPDATE",
+      "correct": false,
+      "severity": "LOW",
+      "latency_ms": 0.13,
+      "summary": "The 2025 Remote Work Addendum updates the core collaboration hours from 10:00-15:00 to 09:00-16:00 for global full-time employees."
+    },
+    {
+      "case_id": "eval_04",
+      "topic": "removable_media_usb",
+      "expected": "CONTRADICTION",
+      "predicted": "CONTRADICTION",
+      "correct": true,
+      "severity": "HIGH",
+      "latency_ms": 0.12,
+      "summary": "The contractor security memo permits engineering contractors to use encrypted USB drives, while the newer InfoSec acceptable use policy strictly prohibits removable media for all contractors without CISO sign-off."
+    },
+    {
+      "case_id": "eval_05",
+      "topic": "log_retention",
+      "expected": "CONTRADICTION",
+      "predicted": "CONTRADICTION",
+      "correct": true,
+      "severity": "HIGH",
+      "latency_ms": 0.06,
+      "summary": "Two active policies mandate conflicting retention periods for authentication and repository access logs in production cloud environments."
+    },
+    {
+      "case_id": "eval_06",
+      "topic": "resignation_notice_period",
+      "expected": "CONTRADICTION",
+      "predicted": "SCOPE_DIFFERENCE",
+      "correct": false,
+      "severity": "LOW",
+      "latency_ms": 0.06,
+      "summary": "The engineering charter specifies a longer notice period for US engineering staff compared to the general HR offboarding guide for all US employees."
+    },
+    {
+      "case_id": "eval_07",
+      "topic": "password_rotation",
+      "expected": "CONTRADICTION",
+      "predicted": "CONTRADICTION",
+      "correct": true,
+      "severity": "HIGH",
+      "latency_ms": 2204.84,
+      "summary": "The IT access policy mandates a 90-day password rotation for all employees, whereas the newer IAM authentication standard strictly prohibits periodic password expiration."
+    },
+    {
+      "case_id": "eval_08",
+      "topic": "pto_accrual",
+      "expected": "SCOPE_DIFFERENCE",
+      "predicted": "SCOPE_DIFFERENCE",
+      "correct": true,
+      "severity": "NONE",
+      "latency_ms": 5645.57,
+      "summary": "PTO accrual rules differ cleanly based on regional jurisdiction and employee classification."
+    },
+    {
+      "case_id": "eval_09",
+      "topic": "byod_device_policy",
+      "expected": "SCOPE_DIFFERENCE",
+      "predicted": "SCOPE_DIFFERENCE",
+      "correct": true,
+      "severity": "NONE",
+      "latency_ms": 6936.93,
+      "summary": "The employee handbook mandates corporate-issued laptops for full-time employees, while the contractor memo requires encrypted personal workstations for independent contractors."
+    },
+    {
+      "case_id": "eval_10",
+      "topic": "flight_class_eligibility",
+      "expected": "SCOPE_DIFFERENCE",
+      "predicted": "SCOPE_DIFFERENCE",
+      "correct": true,
+      "severity": "NONE",
+      "latency_ms": 5248.63,
+      "summary": "The policies address different flight duration scopes without overlapping rules."
+    },
+    {
+      "case_id": "eval_11",
+      "topic": "retirement_benefit_plan",
+      "expected": "SCOPE_DIFFERENCE",
+      "predicted": "SCOPE_DIFFERENCE",
+      "correct": true,
+      "severity": "NONE",
+      "latency_ms": 6376.79,
+      "summary": "Retirement benefit rates differ between US and UK employees due to distinct regional scopes."
+    },
+    {
+      "case_id": "eval_12",
+      "topic": "expense_approval_threshold",
+      "expected": "SCOPE_DIFFERENCE",
+      "predicted": "CONSENSUS",
+      "correct": false,
+      "severity": "NONE",
+      "latency_ms": 5706.4,
+      "summary": "The policies address different spending tiers without any overlap or conflicting approval rules."
+    },
+    {
+      "case_id": "eval_13",
+      "topic": "onsite_attendance",
+      "expected": "TEMPORAL_UPDATE",
+      "predicted": "TEMPORAL_UPDATE",
+      "correct": true,
+      "severity": "NONE",
+      "latency_ms": 5915.34,
+      "summary": "The 2025 remote work addendum explicitly supersedes the 2024 employee handbook regarding weekly on-site attendance days."
+    },
+    {
+      "case_id": "eval_14",
+      "topic": "home_office_stipend",
+      "expected": "TEMPORAL_UPDATE",
+      "predicted": "TEMPORAL_UPDATE",
+      "correct": true,
+      "severity": "NONE",
+      "latency_ms": 6781.44,
+      "summary": "The 2025 remote work addendum explicitly supersedes the 2023 home office stipend policy by increasing the amount to $750."
+    },
+    {
+      "case_id": "eval_15",
+      "topic": "expense_submission_window",
+      "expected": "TEMPORAL_UPDATE",
+      "predicted": "TEMPORAL_UPDATE",
+      "correct": true,
+      "severity": "NONE",
+      "latency_ms": 6008.15,
+      "summary": "The 2024 travel and expense policy explicitly supersedes the 2023 policy by extending the submission window from 15 to 30 calendar days for all employees."
+    },
+    {
+      "case_id": "eval_16",
+      "topic": "remote_access_vpn",
+      "expected": "TEMPORAL_UPDATE",
+      "predicted": "TEMPORAL_UPDATE",
+      "correct": true,
+      "severity": "NONE",
+      "latency_ms": 5853.46,
+      "summary": "The 2025 Zero-Trust rollout document explicitly replaces the legacy 2022 IPsec VPN requirement for all remote personnel."
+    },
+    {
+      "case_id": "eval_17",
+      "topic": "generative_ai_usage",
+      "expected": "AMBIGUOUS_OVERLAP",
+      "predicted": "SCOPE_DIFFERENCE",
+      "correct": false,
+      "severity": "LOW",
+      "latency_ms": 4934.91,
+      "summary": "The contractor memo permits approved enterprise-hosted AI tools for boilerplate code, while the acceptable use policy prohibits third-party public AI tools, addressing different operational scopes."
+    },
+    {
+      "case_id": "eval_18",
+      "topic": "local_admin_privileges",
+      "expected": "AMBIGUOUS_OVERLAP",
+      "predicted": "SCOPE_DIFFERENCE",
+      "correct": false,
+      "severity": "LOW",
+      "latency_ms": 7164.57,
+      "summary": "Endpoint hardening mandates standard user accounts for all corporate laptops, whereas the engineering setup allows temporary elevated privileges specifically for backend engineers using container toolchains."
+    },
+    {
+      "case_id": "eval_19",
+      "topic": "mobile_email_access",
+      "expected": "AMBIGUOUS_OVERLAP",
+      "predicted": "AMBIGUOUS_OVERLAP",
+      "correct": true,
+      "severity": "HIGH",
+      "latency_ms": 5947.83,
+      "summary": "Employee handbook permits BYOD access to corporate email via MDM, while the data loss prevention policy prohibits downloading corporate attachments on non-company hardware."
+    },
+    {
+      "case_id": "eval_20",
+      "topic": "work_from_abroad",
+      "expected": "AMBIGUOUS_OVERLAP",
+      "predicted": "AMBIGUOUS_OVERLAP",
+      "correct": true,
+      "severity": "HIGH",
+      "latency_ms": 5715.78,
+      "summary": "The flexible work policy allows 30 days abroad with manager approval, while the later tax compliance policy mandates Legal and Tax pre-clearance for specific jurisdictions regardless of duration, creating confusion over whether manager approval suffices or additional pre-clearance is needed."
+    },
+    {
+      "case_id": "eval_21",
+      "topic": "security_incident_reporting",
+      "expected": "CONSENSUS",
+      "predicted": "CONSENSUS",
+      "correct": true,
+      "severity": "NONE",
+      "latency_ms": 4925.36,
+      "summary": "Both documents consistently require reporting suspected security incidents or lost devices to InfoSec within the same 24-hour timeframe."
+    },
+    {
+      "case_id": "eval_22",
+      "topic": "security_incident_reporting_eu",
+      "expected": "CONSENSUS",
+      "predicted": "CONSENSUS",
+      "correct": true,
+      "severity": "NONE",
+      "latency_ms": 5893.16,
+      "summary": "Both regional and global policies consistently require personnel to report security incidents and lost hardware or devices to InfoSec within 24 hours."
+    },
+    {
+      "case_id": "eval_23",
+      "topic": "mfa_requirement",
+      "expected": "CONSENSUS",
+      "predicted": "CONSENSUS",
+      "correct": true,
+      "severity": "NONE",
+      "latency_ms": 6850.37,
+      "summary": "Both policies consistently require secure, phishing-resistant multi-factor authentication for cloud and enterprise access."
+    },
+    {
+      "case_id": "eval_24",
+      "topic": "security_training",
+      "expected": "CONSENSUS",
+      "predicted": "CONSENSUS",
+      "correct": true,
+      "severity": "NONE",
+      "latency_ms": 5288.45,
+      "summary": "Both policies reinforce the requirement for annual security awareness training for all personnel."
+    }
+  ]
+}
